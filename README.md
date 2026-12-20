@@ -38,7 +38,7 @@ LLM agents · MCP · RAG · Computer vision · Loki
 ## Highlights
 
 - 🏅 **AWS Certified Cloud Practitioner**, score 1000/1000
-- 🥉 **3rd place in Türkiye**, Huawei & BTK R&D Coding Marathon 2025
+- 🥉 **3rd place in Türkiye**, Huawei Turkey R&D Coding Marathon 2025
 - ☁️ **AWS Cloud Captain & Founder**, AWS Student Builder Group at Sakarya University
 - 👥 **Project Development Team Lead**, HSD Sakarya University
 - 🔐 **Barikat Cybersecurity Training Program**, certificate of achievement
